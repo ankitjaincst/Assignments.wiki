@@ -79,13 +79,14 @@ https://www.youtube-nocookie.com/embed/< trailer >  where  <trailer> is already 
 
 **Note ::**
 
-Things to be analyzed for the assignment: 
+Things to be analyzed from the assignment: 
 
 1. Code quality to be shown with optimal use of modules / organized code .
-2. Try to follow the best practices of any library/framework you use .  
-3. Subsequent rounds may be based on modifications to assignment so have thorough grasp on how and why your code works. 
-4. We have kept this assignment close to a real world use case . Feel free to think and add something more to the feature . 
-5. Additional knowledge Async Programming in Javascript , Core Javascript (clear understanding of closures / variable hoisting ) , ES6 , any other modern JS frameworks (Angular2 / Ember / React / Vue .. you can also surprise us with the same assignment done in an additional framework :) ) will help you stand out among candidates . 
+2. Try to follow the best practices of any library/framework you use . 
+3. The css does not have to be exact, but the functionality should be clear to understand where to click .
+4. Subsequent rounds may be based on modifications to assignment so have thorough grasp on how and why your code works. 
+5. We have kept this assignment close to a real world use case . Feel free to think and add something more to the feature . 
+6. Additional knowledge Async Programming in Javascript , Core Javascript (clear understanding of closures / variable hoisting ) , ES6 , any other modern JS frameworks (Angular2 / Ember / React / Vue .. you can also surprise us with the same assignment done in an additional framework :) ) will help you stand out among candidates . 
 
 We at Porter love to build amazing features with new technologies . 
 Hope you have fun with the assignment and learn or try to do something new . 
