@@ -75,7 +75,7 @@ Eg. usage :
     <iframe src="https://www.youtube-nocookie.com/embed/m5_A0Wx0jU4?rel=0&amp;amp;controls=0&amp;amp;showinfo=0" frameborder="0" allowfullscreen=""></iframe> 
  
 
-https://www.youtube-nocookie.com/embed/< trailer >  where  <trailer> is already available in the json for each show .
+https://www.youtube-nocookie.com/embed/< trailer >  where  trailer is already available in the json for each show .
 
 **Note ::**
 
