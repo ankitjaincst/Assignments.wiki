@@ -1,6 +1,6 @@
-### Assignment Frontend : React JS
+### Assignment Frontend : 
 
-**Objective** : Build a netflix type single page app using ReactJS. 
+**Objective** :  Build a netflix type feature . You can visit netflix.com and even get an idea, what we are only trying to test is if you can build a sample page which looks something like that of netflix using basic knowledge of javascript / css / html / ajax .
 
 The app does 2 things :  
 1. Gives you a search feature where you can search from given list of tv shows .  
@@ -81,12 +81,14 @@ https://www.youtube-nocookie.com/embed/< trailer >  where  <trailer> is already 
 
 Things to be analyzed for the assignment: 
 
-1. Code quality to be shown with optimal use of React components .  
-2. Clear understanding of props / state / life cycle events in React .  
-3. Bonus if assignment is done using ReactRouter to differentiate between Show/Details pages .  
-4. Subsequent rounds may be based on modifications to assignment .  
-5. Additional knowledge of Redux , Rx.JS , Async Programming in Javascript , Core Javascript (clear understanding of closures / variable hoisting ) , ES6 , any other modern JS frameworks (Angular2 / Ember .. you can also surprise us with the same assignment done in an additonal framework :) ) will help you stand out among candidates . .  
+1. Code quality to be shown with optimal use of modules / organized code .
+2. Try to follow the best practices of any library/framework you use .  
+3. Subsequent rounds may be based on modifications to assignment so have thorough grasp on how and why your code works. 
+4. We have kept this assignment close to a real world use case . Feel free to think and add something more to the feature . 
+5. Additional knowledge Async Programming in Javascript , Core Javascript (clear understanding of closures / variable hoisting ) , ES6 , any other modern JS frameworks (Angular2 / Ember / React / Vue .. you can also surprise us with the same assignment done in an additional framework :) ) will help you stand out among candidates . 
 
+We at Porter love to build amazing features with new technologies . 
+Hope you have fun with the assignment and learn or try to do something new . 
 
 
 
